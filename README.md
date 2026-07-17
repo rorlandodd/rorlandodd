@@ -1,5 +1,6 @@
-## Hi there 👋
-
+## Hola, soy Orlando Díaz
+Soy Ingeniero en Informtica, apasionado por crear soluciones eficientes, escalables y de alta calidad.
+Me interesa el desarrollo de aplicaciones, la automatización de procesos y el aprendizaje continuo de nuevas tecnologías.
 <!--
 **rorlandodd/rorlandodd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
